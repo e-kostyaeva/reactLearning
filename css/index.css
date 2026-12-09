@@ -1,0 +1,37 @@
+body {
+        background-color: rgb(238, 250, 255);
+}
+
+.screen {
+        min-height: 100vh; /* Минимальная высота контейнера, здесь - 100% высоты экрана*/
+        display: flex; /* Включает для контейнера режим раскладки Flexbox */
+        flex-direction: column; /* Задает направление, в котором выстраиваются потомки внутри контейнера */
+        justify-content: center; /* Выравнивание по горизонтали */
+        align-items: center; /* Выравнивание по вертикали */
+}
+
+.board-row {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+}
+
+.square {
+        width: clamp( 60px, 15vw, 110px );
+        height: clamp( 60px, 15vw, 110px );
+        background-color: white;
+        color: black;
+        border-width: 1px;
+        border-color: black;
+        border-collapse: none;
+        font-size: larger;
+        font-weight: bold;
+}
+
+.status {
+        margin-bottom: 10px;
+        font-size: larger;
+        font-weight: bold;
+        color: rgb(82, 29, 29);
+}
